@@ -1,0 +1,12 @@
+{
+  "name": "sample-notes",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "test": "node -e 0",
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "husky": "9.1.7"
+  }
+}
