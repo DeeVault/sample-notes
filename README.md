@@ -1,3 +1,3 @@
 # sample-notes
 
-A few notes.
+A few short notes.
